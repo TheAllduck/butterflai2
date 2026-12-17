@@ -1,0 +1,16 @@
+**HANDOFF — ButterflAI Week 6: Does sunspot emergence have memory?**
+
+I recorded these four predictions before running the notebook. All log-likelihood comparisons use \(s\in[-6,11]\) years.
+
+| Check | My prediction |
+|---|---|
+| Forward vs. backward near-pair counts | **Equal.** With observations on days 0, 1, and 3 and a two-day cutoff, there are two pairs in either direction. Reversing the pairs preserves their gaps. |
+| Which base gets a detectable gain from history? | **Only the Week 4 parametric champion.** The neural field may already capture more of the systematic variation in the underlying rate. |
+| Held-out history gain for the champion | **+1.2 nats per hemicycle-year.** I’ll compare the measured gain with the actual resolution floor: the larger of the seed spread and the paired standard error. The example floor was **1.0019**. |
+| Apparent gain from letting events predict themselves | **+8 nats per hemicycle-year after refitting.** I’ll report this diagnostic separately from the official comparison. |
+
+A **triggering kernel** uses only strictly earlier observations from the same hemispheric cycle. Switching from \(<\) to \(\le\) lets an event boost its own score. At fixed coefficients, that changes the intensity only at isolated timestamps and leaves the integral unchanged. After refitting, larger coefficients can also boost the rate over a nonzero interval, so the diagnostic measures the **net** gain after the integral penalty.
+
+My next term is **branching ratio**: the expected number of direct offspring per event in the model. I’ll use it to check whether a fitted history effect presses against the stability bound.
+
+**Next step:** Run the notebook, check all four predictions against the measured results, and submit the updated handoff with the notebook. Paste the latest handoff after the prompt next session.
