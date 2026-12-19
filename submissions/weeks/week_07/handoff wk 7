@@ -1,0 +1,62 @@
+HANDOFF
+turns: 25
+learns by: a mix of definitions, examples, analogies, contrasts, and seeing terms used
+
+domain: point processes | level: 4 | milestone: 4 reached | anchor: mark distribution
+marked point process | claim: no | prior: none | end: unused | no quote
+mark | claim: no | prior: none | end: deployed | "Both longitude marks come from that same viewing window"
+mark distribution | claim: no | prior: none | end: unused | no quote
+ground process | claim: no | prior: none | end: introduced | no quote
+unpredictable marks | claim: no | prior: none | end: unused | no quote
+circular density | claim: no | prior: none | end: unused | no quote
+von Mises distribution | claim: no | prior: none | end: unused | no quote
+wrapped Cauchy distribution | claim: no | prior: none | end: unused | no quote
+other deployed: triggering kernel, matched lag window, past-minus-future score
+other open: branching ratio
+
+domain: statistical inference | level: 4 | milestone: 4 reached | anchor: bandwidth selection
+selection function | claim: no | prior: none | end: introduced | no quote
+randomization null | claim: no | prior: none | end: deployed | "the window-preserving null already expects more close pairs"
+bandwidth selection | claim: no | prior: none | end: unused | no quote
+other deployed: paired standard error, reporting threshold, visibility-only baseline, held-out hemicycle, sensitivity check
+other open: degeneracy
+
+domain: solar cycle physics | level: 3 | milestone: 3 reached | anchor: Carrington longitude
+Carrington longitude | claim: no | prior: none | end: introduced | no quote
+central meridian distance | claim: no | prior: none | end: unused | no quote
+active longitude | claim: no | prior: none | end: unused | no quote
+advection | claim: no | prior: none | end: unused | no quote
+giant cell convection | claim: no | prior: none | end: unused | no quote
+other deployed: recurrence, nesting, far-side passage
+other open: none
+
+domain: machine learning | level: 3 | milestone: 3 reached | anchor: none
+other deployed: none this session
+other open: none this session
+
+WEEK 7 PREDICTIONS AND RESULTS
+
+1. OPEN — A visibility-preserving null will flatten apparent clustering
+   mainly at short lags, with some change near one rotation. Compare it
+   with the uniform-circle null across lags.
+
+2. OPEN — The telescope-to-solar score gain ratio will be about 30:1.
+   Divide the visibility-only gain over uniform by the additional gain
+   from adding solar longitude preferences, both in nats per event.
+
+3. OPEN — Recurrence will account for more close pairs than nesting.
+   Independent observations tracking group identity across the far-side
+   passage would help distinguish a returning group from a new one.
+
+4. TESTED — I predicted a near-zero past-minus-future score. On six
+   held-out hemicycles with matched 20–34 day lag windows, both directions
+   beat the visibility-only baseline: past +0.0290, future +0.0357 nats
+   per event. Past minus future was −0.0067 ± 0.0024 nats per event
+   (mean ± paired standard error). The future scored higher under my
+   one-standard-error reporting rule, so my prediction missed the
+   primary result.
+
+   After excluding pairs flagged as possible returns, past minus future
+   was −0.0013 ± 0.0015 nats per event, inside the reporting band. The
+   result was sensitive to which pairs were included. The filter cannot
+   verify group identity, so recurrence and nesting both remain possible.
